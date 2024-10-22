@@ -17,9 +17,8 @@
 
     ### **Ejemplo en imagen**
     ![API](https://apiaddicts-web.s3.eu-west-1.amazonaws.com/wp-content/uploads/2022/08/12150313/1_7yAihbfGrMCzjUzIF2UitA-768x377.png)
-    *Tomado de [API](https://www.apiaddicts.org/guia-de-apis-para-principiantes/) *
-
-
+    Tomado de [API](https://www.apiaddicts.org/guia-de-apis-para-principiantes/) 
+    
     ### **Ejemplo en Revit API**
 
     Imagina que tienes un proyecto en Revit y necesitas generar automáticamente un reporte de todas las puertas en un edificio. Sin la API, tendrías que abrir manualmente cada vista, buscar las puertas, anotar sus características, y generar el reporte por ti mismo. Pero si usas la **Revit API** (el mesero), puedes simplemente pedirle al "mesero" que recolecte todos los datos de las puertas por ti, sin preocuparte por cómo internamente Revit encuentra esa información.
