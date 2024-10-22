@@ -81,3 +81,5 @@ Carpeta de usuario (para complementos específicos del usuario)
 Ambos archivos son necesarios para que Revit pueda reconocer, cargar y ejecutar el complemento
 - El archivo .dll contiene la funcionalidad, mientras que el archivo .addin proporciona la configuración para cargar dicha funcionalidad en Revit.
               
+## 5 Diagrama de todo este sistema.
+
