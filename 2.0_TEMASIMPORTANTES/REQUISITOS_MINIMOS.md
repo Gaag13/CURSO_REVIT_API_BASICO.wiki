@@ -21,7 +21,7 @@ Aunque el curso no se centrará en C#, los estudiantes interactuarán con códig
 - **Instalar el addin-Manager** : Normalmente, al desarrollar y depurar un complemento con RevitAPI, el usuario tiene que cerrar y volver a abrir Revit cada vez que modifica el código del complemento y desea volver a compilarlo. Pero con Add-In Manager, el usuario puede modificar y ejecutar el complemento directamente sin necesidad de cerrar y volver a abrir Revit una y otra vez. Con la tecnología actual, puede utilizar Hot Reload para acelerarlo, pero pruebe este proyecto, será más rápido con cualquier Addin. *Tomado de [Revit addin Manager](https://github.com/chuongmep/RevitAddInManager)*
 
 ## 4. Uso de Documentación y Búsqueda en la Web
-- **Capacidad de buscar información técnica**: Los estudiantes deben sentirse cómodos buscando documentación oficial, blogs, o foros relacionados con la Revit API. *Tomado de [Revit API Docs]([https://www.revitapidocs.com/2023/)*
+- **Capacidad de buscar información técnica**: Los estudiantes deben sentirse cómodos buscando documentación oficial, blogs, o foros relacionados con la Revit API. *Tomado de [Revit API Docs](https://www.revitapidocs.com/2023/)*
 - **Navegar en la documentación de la API de Revit**: Familiarizarse con la documentación oficial en línea de Autodesk y el uso de herramientas como The Building Coder (blog de la comunidad Revit API). *[The buildingcoder](https://thebuildingcoder.typepad.com)*
 
 ## 5. Computadora con Revit y permisos de instalación
