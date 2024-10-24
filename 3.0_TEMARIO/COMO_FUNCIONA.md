@@ -83,4 +83,4 @@ Ambos archivos son necesarios para que Revit pueda reconocer, cargar y ejecutar 
               
 ## 5 Diagrama de todo este sistema.
 
-![Imagen](https://github.com/Gaag13/CURSO_REVIT_API_BASICO/blob/main/sistema.png?raw=true)
+![Imagen](https://github.com/Gaag13/CURSO_REVIT_API_BASICO/blob/main/IMAGENES/sistema.png?raw=true)
