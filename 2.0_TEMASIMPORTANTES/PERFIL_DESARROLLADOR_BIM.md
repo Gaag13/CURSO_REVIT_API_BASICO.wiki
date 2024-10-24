@@ -50,3 +50,6 @@ La otra rama del desarrollo BIM está relacionada con el uso de **Autodesk Platf
 
 ### Relevancia en Colombia:
 Con la transformación digital en marcha y la adopción de servicios en la nube, el uso de **APS** es cada vez más relevante en Colombia. Las empresas de construcción y diseño están comenzando a adoptar soluciones en la nube para mejorar la colaboración entre equipos remotos, optimizar la gestión de proyectos y facilitar la visualización de modelos sin
+
+### Esquema basico del perfil Desarrollador BIM
+![Perfil BIM](https://github.com/Gaag13/CURSO_REVIT_API_BASICO/blob/main/IMAGENES/PEFIL%20DEL%20DESARROLLADOR%20BIM.png?raw=true)

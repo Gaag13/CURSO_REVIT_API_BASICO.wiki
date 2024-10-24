@@ -65,5 +65,5 @@ El plan de adopción de BIM se llevará a cabo en un horizonte de **7 años**, d
 - **2024-2025**: Expansión del uso de BIM en hasta el **75%** de los proyectos públicos.
 - **2026**: Mandato nacional para el uso de BIM en todos los proyectos públicos y cofinanciados.
 
-Este plan asegura que tanto el sector público como privado en Colombia estén preparados para una adopción masiva de la metodología BIM, mejorando la calidad y eficiencia de la infraestructura del país.
+Este plan asegura que tanto el sector público como privado en Colombia estén preparados para una adopción masiva de la metodología BIM, mejorando la calidad y eficiencia de la infraestructura del país. **Tomado** de [Estrategia BIM Colombia](https://colaboracion.dnp.gov.co/CDT/Prensa/Estrategia-Nacional-BIM-2020-2026.pdf)
 
